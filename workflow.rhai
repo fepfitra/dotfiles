@@ -62,6 +62,12 @@ export let workflow = #{
 		strategy: "merge",
 		unsafe_shell_hooks: helper::arch_prescripts("vivaldi vivaldi-ffmpeg-codecs")
 	},
+	obs: #{
+		targets: "~/.config/obs-studio",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: helper::arch_prescripts("obs-studio")
+	},
 	legcord: #{
 		targets: "~/.config/legcord",
 		enabled: true,
