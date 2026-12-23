@@ -55,6 +55,15 @@ export let workflow = #{
 		enabled: true,
 		strategy: "merge",
 	},
+	"android-cli": #{
+		targets: "~/.local/share/android-cli",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: "curl -fsSL https://dl.google.com/android/cli/latest/linux_x86_64/install.sh | bash && android init",
+			pre_undeploy: "rm -f ~/.local/bin/android",
+		}
+	},
 	dcal: #{
 		targets: "~/.local/share/dankcal",
 		enabled: true,
