@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Conduit Quick Ask
+Comment=Ask Hermes one thing without leaving what you are doing
+Exec=hermes-conduit --quick-ask
+Icon=conduit-desktop
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=conduit;hermes;ask;quick;

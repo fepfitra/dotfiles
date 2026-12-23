@@ -50,6 +50,11 @@ export let workflow = #{
 		enabled: true,
 		strategy: "merge",
 	},
+	"conduit-quick-ask": #{
+		targets: "~/.local/share/applications",
+		enabled: true,
+		strategy: "merge",
+	},
 	conduit: #{
 		targets: "~/.config/Conduit",
 		enabled: true,

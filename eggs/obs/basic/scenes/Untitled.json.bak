@@ -75,7 +75,9 @@
             "uuid": "993d28b4-dbcd-4efa-b82b-417d7463afc8",
             "id": "browser_source",
             "versioned_id": "browser_source",
-            "settings": {},
+            "settings": {
+                "url": "https://google.com"
+            },
             "mixers": 255,
             "sync": 0,
             "flags": 0,
