@@ -48,6 +48,13 @@ The system uses **`yolk`** for dotfile and package deployment management.
 - **Conflict Resolution:** If a package exists in both `pip` and `uv tool`, remove it from `pip` (`pip uninstall <pkg>`) and rely on the `uv` version.
 - **AUR Packages:** Packages not available on PyPI (like `vicinae`) are managed via `yolk` hooks using `yay` or `paru`.
 
+## Bootstrap a Fresh Arch Box
+Run `bash bootstrap.sh` inside `~/.config/yolk` (real tty, non-root user). It installs base packages, `paru`, `yolk`, enables passwordless sudo (yolk hooks run without a tty), writes `paru.conf`, then runs `yolk sync`.
+
+**paru + NOPASSWD sudo gotcha:** with passwordless sudo, `SudoLoop` breaks every install — paru calls `sudo -n -v`, which fails when no password is required. Keep `SudoLoop` out of `paru.conf` and use `[bin] SudoFlags = -n` instead.
+
+**Hooks fire only on egg state change:** if an egg's hook fails after the egg itself deployed, fix the hook and toggle `enabled: false` -> `yolk sync` -> `enabled: true` -> `yolk sync`. A plain re-sync of an already-✓ egg will not re-run its hook.
+
 ## Yolk Git Workflow
 **CRITICAL:** Any changes made to files within `~/.config/yolk/` **MUST** be immediately followed by a git commit using the `yolk` command wrapper.
 - **Stage & Commit:** `yolk git add . && yolk git commit -m "<type>(<scope>): <description>"`
