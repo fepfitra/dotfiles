@@ -55,6 +55,15 @@ export let workflow = #{
 		enabled: true,
 		strategy: "merge",
 	},
+	waydroid: #{
+		targets: "~/.local/share/waydroid",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: helper::arch_install("waydroid") + " && \"$HOME/.config/yolk/eggs/waydroid/install.sh\"",
+			pre_undeploy: helper::arch_uninstall("waydroid"),
+		}
+	},
 	"android-cli": #{
 		targets: "~/.local/share/android-cli",
 		enabled: true,
