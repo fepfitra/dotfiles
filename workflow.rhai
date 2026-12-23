@@ -36,7 +36,7 @@ export let workflow = #{
 	},
 	tmux: #{
 		targets: "~",
-		enabled: false,
+		enabled: true,
 		strategy: "merge",
 		templates: [".tmux.conf"],
 	},
