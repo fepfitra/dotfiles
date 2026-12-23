@@ -50,6 +50,12 @@ export let workflow = #{
 		enabled: true,
 		strategy: "merge",
 	},
+	conduit: #{
+		targets: "~/.config/Conduit",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: helper::arch_prescripts("hermes-conduit-desktop-bin libappindicator-gtk3")
+	},
 	vivaldi: #{
 		targets: "~/.config/vivaldi",
 		enabled: true,
