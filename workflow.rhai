@@ -61,7 +61,7 @@ export let workflow = #{
 		strategy: "merge",
 		unsafe_shell_hooks: #{
 			pre_deploy: helper::arch_install("waydroid") + " && \"$HOME/.config/yolk/eggs/waydroid/install.sh\"",
-			pre_undeploy: helper::arch_uninstall("waydroid"),
+			pre_undeploy: helper::arch_uninstall("waydroid") + " ; sudo -n rm -rf /var/lib/waydroid",
 		}
 	},
 	"android-cli": #{
