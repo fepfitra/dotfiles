@@ -55,6 +55,15 @@ export let workflow = #{
 		enabled: true,
 		strategy: "merge",
 	},
+	darkline: #{
+		targets: "~/.local/share/darkline",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: "curl -fsSL https://github.com/anomalyco/darkline/releases/latest/download/install.sh | sh && install -Dm644 \"$HOME/.config/yolk/eggs/darkline/anomaly.darkline.desktop\" \"$HOME/.local/share/applications/anomaly.darkline.desktop\"",
+			pre_undeploy: "rm -rf ~/.local/bin/darkline ~/.local/bin/darkline-desktop ~/.local/share/anomaly.darkline ~/.local/share/applications/anomaly.darkline.desktop",
+		}
+	},
 	waydroid: #{
 		targets: "~/.local/share/waydroid",
 		enabled: true,
