@@ -4,7 +4,8 @@ export let dev = #{
 	git: #{
 		targets: "~",
 		enabled: true,
-		strategy: "merge"
+		strategy: "merge",
+		unsafe_shell_hooks: helper::arch_prescripts("git bun uv")
 	},
 	pip: #{
 		targets: "~/.config/pip",

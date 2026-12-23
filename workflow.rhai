@@ -61,9 +61,9 @@ export let workflow = #{
 	},
 	beeper: #{
 		targets: "~/.config/Beeper",
-		enabled: true,
+		enabled: false,
 		strategy: "merge",
-		unsafe_shell_hooks: helper::arch_prescripts("beeper-v4-bin")
+		unsafe_shell_hooks: helper::arch_prescripts("beeper-bin")
 	},
 	element: #{
 		targets: "~/.config/Element",
@@ -85,7 +85,7 @@ export let workflow = #{
 	},
 	megacmd: #{
 		targets: "~/.megaCmd",
-		enabled: true,
+		enabled: false,
 		strategy: "merge",
 		unsafe_shell_hooks: helper::arch_prescripts("megacmd-bin")
 	},
@@ -94,8 +94,8 @@ export let workflow = #{
 		enabled: true,
 		strategy: "merge",
 		unsafe_shell_hooks: #{
-			pre_deploy: helper::arch_install("anki-bin anki-debug") + " && mkdir -p ~/.local/bin && echo '#!/bin/sh' > ~/.local/bin/anki && echo 'PYTHONPATH=/usr/lib/python3.13/site-packages uv run --quiet --python 3.13 --with requests --with beautifulsoup4 --with flask --with protobuf --with waitress --with decorator --with PyQt6 --with PyQt6-WebEngine --with distro /usr/bin/anki \"$@\"' >> ~/.local/bin/anki && chmod +x ~/.local/bin/anki && mkdir -p ~/.local/share/applications && cp /usr/share/applications/anki.desktop ~/.local/share/applications/anki.desktop && sed -i 's|^Exec=.*|Exec=/home/fep/.local/bin/anki %f|' ~/.local/share/applications/anki.desktop && sed -i 's|^TryExec=.*|TryExec=/home/fep/.local/bin/anki|' ~/.local/share/applications/anki.desktop",
-			pre_undeploy: helper::arch_uninstall("anki-bin anki-debug") + " && rm -f ~/.local/bin/anki && rm -f ~/.local/share/applications/anki.desktop"
+			pre_deploy: helper::arch_install("anki") + " && mkdir -p ~/.local/bin && echo '#!/bin/sh' > ~/.local/bin/anki && echo 'PYTHONPATH=/usr/lib/python3.13/site-packages uv run --quiet --python 3.13 --with requests --with beautifulsoup4 --with flask --with protobuf --with waitress --with decorator --with PyQt6 --with PyQt6-WebEngine --with distro /usr/bin/anki \"$@\"' >> ~/.local/bin/anki && chmod +x ~/.local/bin/anki && mkdir -p ~/.local/share/applications && cp /usr/share/applications/anki.desktop ~/.local/share/applications/anki.desktop && sed -i 's|^Exec=.*|Exec=/home/fep/.local/bin/anki %f|' ~/.local/share/applications/anki.desktop && sed -i 's|^TryExec=.*|TryExec=/home/fep/.local/bin/anki|' ~/.local/share/applications/anki.desktop",
+			pre_undeploy: helper::arch_uninstall("anki") + " && rm -f ~/.local/bin/anki && rm -f ~/.local/share/applications/anki.desktop"
 		}
 	},
 	"pacman-hooks": #{

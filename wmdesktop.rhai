@@ -62,7 +62,7 @@ export let wmdesktop = #{
 	},
 	vicinae: #{
 		targets: "~/.config/vicinae",
-		enabled: true,
+		enabled: false,
 		unsafe_shell_hooks: helper::arch_prescripts("vicinae")
 	},
 	satty: #{
@@ -79,5 +79,13 @@ export let wmdesktop = #{
 		targets: "~/.config/fcitx5",
 		enabled: false,
 		unsafe_shell_hooks: helper::arch_prescripts("fcitx5 fcitx5-mozc fcitx5-gtk fcitx5-qt fcitx5-configtool fcitx5-material-color")
+	},
+	i3: #{
+		targets: "~/.config/i3",
+		enabled: false,
+	},
+	sway: #{
+		targets: "~/.config/sway",
+		enabled: false,
 	},
 };
