@@ -20,7 +20,7 @@ export let workflow = #{
 		targets: "~/.config/nushell",
 		enabled: true,
 		unsafe_shell_hooks: #{
-			pre_deploy: helper::arch_install("nushell zoxide fortune-mod bc"),
+			pre_deploy: helper::arch_install("nushell zoxide fortune-mod bc less"),
 		}
 	},
 	onefetch: #{
