@@ -142,8 +142,8 @@ def --env y [...args] {
 	rm -fp $tmp
 }
 
-let fish_completer = {|spans|
-    fish --command $"complete '--do-complete=($spans | str replace --all "'" "\\'" | str join ' ')'"
+let fish_completer = {|place|
+    fish --command $"complete '--do-complete=($place.command | str replace --all "'" "\\'" | str join ' ')'"
     | from tsv --flexible --noheaders
     | rename value description
     | update value {|row|
