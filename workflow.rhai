@@ -20,7 +20,7 @@ export let workflow = #{
 		targets: "~/.config/nushell",
 		enabled: true,
 		unsafe_shell_hooks: #{
-			pre_deploy: helper::arch_install("nushell"),
+			pre_deploy: helper::arch_install("nushell zoxide fortune-mod bc"),
 		}
 	},
 	onefetch: #{
@@ -49,6 +49,12 @@ export let workflow = #{
 		targets: "~/.zen",
 		enabled: true,
 		strategy: "merge",
+	},
+	vivaldi: #{
+		targets: "~/.config/vivaldi",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: helper::arch_prescripts("vivaldi vivaldi-ffmpeg-codecs")
 	},
 	legcord: #{
 		targets: "~/.config/legcord",
