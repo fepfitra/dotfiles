@@ -89,12 +89,6 @@ export let workflow = #{
 		strategy: "merge",
 		unsafe_shell_hooks: helper::arch_prescripts("thunderbird")
 	},
-	megacmd: #{
-		targets: "~/.megaCmd",
-		enabled: false,
-		strategy: "merge",
-		unsafe_shell_hooks: helper::arch_prescripts("megacmd-bin")
-	},
 	anki: #{
 		targets: "~/.local/share/Anki2",
 		enabled: true,
