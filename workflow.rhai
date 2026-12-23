@@ -69,8 +69,8 @@ export let workflow = #{
 		enabled: true,
 		strategy: "merge",
 		unsafe_shell_hooks: #{
-			pre_deploy: "curl -fsSL https://dl.google.com/android/cli/latest/linux_x86_64/install.sh | bash && android init",
-			pre_undeploy: "rm -f ~/.local/bin/android",
+			pre_deploy: "curl -fsSL https://dl.google.com/android/cli/latest/linux_x86_64/install.sh | bash && ~/.local/bin/android init && ~/.local/bin/android sdk install platforms/android-35 build-tools/35.0.0",
+			pre_undeploy: "rm -rf ~/Android ~/.android ~/.local/bin/android ~/.hermes/skills/android-cli",
 		}
 	},
 	dcal: #{
