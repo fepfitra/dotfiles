@@ -55,7 +55,7 @@ export let wmdesktop = #{
 	},
 	sddm: #{
 		targets: "~/.local/share/yolk/sddm",
-		enabled: true,
+		enabled: false,
 		unsafe_shell_hooks: #{
 			pre_deploy: helper::arch_install("sddm qt5-graphicaleffects qt5-quickcontrols2 qt5-svg") + " && ./eggs/sddm/install.sh",
 		}

@@ -29,7 +29,15 @@ grep -q '^\[bin\]' ~/.config/paru/paru.conf 2>/dev/null ||
 # SudoLoop breaks with NOPASSWD: paru calls `sudo -n -v`, which always fails.
 sed -i '/^SudoLoop$/d' ~/.config/paru/paru.conf
 
-say "6/6 yolk sync"
+say "6/8 yolk sync"
 cd ~/.config/yolk
 yolk sync
+
+say "7/8 dux shell + greeter"
+sudo pacman -S --needed --noconfirm dux-shell greetd
+command -v dms-greeter >/dev/null || paru -S --needed --noconfirm dux-greeter-bin
+sudo systemctl disable sddm 2>/dev/null || true
+
+say "8/8 greetd config"
+dms-greeter install -y --compositor niri
 echo "done"
