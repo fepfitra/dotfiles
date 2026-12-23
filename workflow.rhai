@@ -66,7 +66,10 @@ export let workflow = #{
 		targets: "~/.config/obs-studio",
 		enabled: true,
 		strategy: "merge",
-		unsafe_shell_hooks: helper::arch_prescripts("obs-studio")
+		unsafe_shell_hooks: #{
+			pre_deploy: helper::arch_install("obs-studio") + " && ./eggs/obs/install.sh",
+			pre_undeploy: helper::arch_uninstall("obs-studio v4l2loopback-dkms v4l2loopback-utils"),
+		}
 	},
 	legcord: #{
 		targets: "~/.config/legcord",

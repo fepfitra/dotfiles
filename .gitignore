@@ -100,3 +100,8 @@ eggs/**/History/
 # Thunderbird profile (local only, contains secrets)
 eggs/thunderbird/*
 !eggs/thunderbird/.gitkeep
+
+eggs/obs/logs/
+eggs/obs/profiler_data/
+eggs/obs/updates/
+eggs/obs/.sentinel/
