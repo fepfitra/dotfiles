@@ -35,4 +35,8 @@ yolk sync
 
 # dux shell lives in extra, not in an egg hook — install explicitly
 sudo pacman -S --needed --noconfirm dux-shell
+
+say "tpm plugins"
+[ -d ~/.tmux/plugins/tpm ] || git clone -q --depth 1 https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
+~/.tmux/plugins/tpm/bin/install_plugins >/dev/null
 echo "done"
