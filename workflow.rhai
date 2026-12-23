@@ -73,13 +73,13 @@ export let workflow = #{
 	},
 	element: #{
 		targets: "~/.config/Element",
-		enabled: true,
+		enabled: false,
 		strategy: "merge",
 		unsafe_shell_hooks: helper::arch_prescripts("element-desktop")
 	},
 	bottles: #{
 		targets: "~/.config/bottles",
-		enabled: true,
+		enabled: false,
 		strategy: "merge",
 		unsafe_shell_hooks: helper::arch_prescripts("bottles")
 	},

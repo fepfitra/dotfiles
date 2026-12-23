@@ -26,7 +26,7 @@ export let editor = #{
 	},
 	onlyoffice: #{
 		targets: "~/.config/onlyoffice",
-		enabled: true,
+		enabled: false,
 		unsafe_shell_hooks: helper::arch_prescripts("onlyoffice-bin")
 	},
 	latex: #{
