@@ -105,3 +105,4 @@ eggs/obs/logs/
 eggs/obs/profiler_data/
 eggs/obs/updates/
 eggs/obs/.sentinel/
+/.local_egg_states

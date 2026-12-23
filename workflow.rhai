@@ -67,7 +67,7 @@ export let workflow = #{
 		enabled: true,
 		strategy: "merge",
 		unsafe_shell_hooks: #{
-			pre_deploy: helper::arch_install("obs-studio") + " && ./eggs/obs/install.sh",
+			pre_deploy: helper::arch_install("obs-studio") + " && \"$HOME/.config/yolk/eggs/obs/install.sh\"",
 			pre_undeploy: helper::arch_uninstall("obs-studio v4l2loopback-dkms v4l2loopback-utils"),
 		}
 	},
@@ -117,7 +117,7 @@ export let workflow = #{
 		targets: "~/.local/share/yolk/pacman-hooks",
 		enabled: true,
 		unsafe_shell_hooks: #{
-			pre_deploy: helper::arch_install("pacman-contrib") + " && sudo mkdir -p /etc/pacman.d/hooks && sudo cp ./eggs/pacman-hooks/90-paccache.hook /etc/pacman.d/hooks/",
+			pre_deploy: helper::arch_install("pacman-contrib") + " && sudo mkdir -p /etc/pacman.d/hooks && sudo cp \"$HOME/.config/yolk/eggs/pacman-hooks/90-paccache.hook\" /etc/pacman.d/hooks/",
 			pre_undeploy: "sudo rm -f /etc/pacman.d/hooks/90-paccache.hook"
 		}
 	},

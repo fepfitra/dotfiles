@@ -57,14 +57,14 @@ export let wmdesktop = #{
 		targets: "~/.local/share/yolk/sddm",
 		enabled: false,
 		unsafe_shell_hooks: #{
-			pre_deploy: helper::arch_install("sddm qt5-graphicaleffects qt5-quickcontrols2 qt5-svg") + " && ./eggs/sddm/install.sh",
+			pre_deploy: helper::arch_install("sddm qt5-graphicaleffects qt5-quickcontrols2 qt5-svg") + " && \"$HOME/.config/yolk/eggs/sddm/install.sh\"",
 		}
 	},
 	greetd: #{
 		targets: "~/.local/share/yolk/greetd",
 		enabled: true,
 		unsafe_shell_hooks: #{
-			pre_deploy: helper::arch_install("greetd dux-greeter-bin") + " && ./eggs/greetd/install.sh",
+			pre_deploy: helper::arch_install("greetd dux-greeter-bin") + " && \"$HOME/.config/yolk/eggs/greetd/install.sh\"",
 		}
 	},
 	vicinae: #{

@@ -1,0 +1,1779 @@
+[
+  {
+    "id": "en-us-x-multi",
+    "fileId": "en-us-x-multi-r86",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/en-us/en-us-x-multi-r86.zvoice",
+    "sha256Checksum": "818cd5b457c3f11b1aa5486bda2bdc7fcdef5c69774fda9a04047a68e26a864b",
+    "compressedSize": 14728149,
+    "speakers": [
+      {
+        "speaker": "sfg",
+        "name": "Chrome OS US English 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "iob",
+        "name": "Chrome OS US English 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "iog",
+        "name": "Chrome OS US English 3",
+        "gender": "female"
+      },
+      {
+        "speaker": "iol",
+        "name": "Chrome OS US English 4",
+        "gender": "male"
+      },
+      {
+        "speaker": "iom",
+        "name": "Chrome OS US English 5",
+        "gender": "male"
+      },
+      {
+        "speaker": "tpc",
+        "name": "Chrome OS US English 6",
+        "gender": "female"
+      },
+      {
+        "speaker": "tpd",
+        "name": "Chrome OS US English 7",
+        "gender": "male"
+      },
+      {
+        "speaker": "tpf",
+        "name": "Chrome OS US English 8",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "en-gb-x-multi",
+    "fileId": "en-gb-x-multi-r71",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/en-gb/en-gb-x-multi-r71.zvoice",
+    "sha256Checksum": "66e77aa627c88d534579cc264a0406f802863619bd0afd1f236f2df0d5f80c8b",
+    "compressedSize": 11629958,
+    "speakers": [
+      {
+        "speaker": "fis",
+        "name": "Chrome OS UK English 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "rjs",
+        "name": "Chrome OS UK English 2",
+        "gender": "male"
+      },
+      {
+        "speaker": "gba",
+        "name": "Chrome OS UK English 3",
+        "gender": "female"
+      },
+      {
+        "speaker": "gbb",
+        "name": "Chrome OS UK English 4",
+        "gender": "male"
+      },
+      {
+        "speaker": "gbc",
+        "name": "Chrome OS UK English 5",
+        "gender": "female"
+      },
+      {
+        "speaker": "gbd",
+        "name": "Chrome OS UK English 6",
+        "gender": "male"
+      },
+      {
+        "speaker": "gbg",
+        "name": "Chrome OS UK English 7",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "pt-br-x-multi",
+    "fileId": "pt-br-x-multi-r67",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/pt-br/pt-br-x-multi-r67.zvoice",
+    "sha256Checksum": "990ea31d3fc44f983c328b666ce2b414f98f59e06c810a4a4266d98dac5b7b08",
+    "compressedSize": 9208614,
+    "speakers": [
+      {
+        "speaker": "afs",
+        "name": "Chrome OS portugu\u00eas do Brasil",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "es-us-x-multi",
+    "fileId": "es-us-x-multi-r69",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/es-us/es-us-x-multi-r69.zvoice",
+    "sha256Checksum": "f6b781209b0f7fc3c88ed396b87fff3a47ce3a4737e81bccaf63cedeca433814",
+    "compressedSize": 9691733,
+    "speakers": [
+      {
+        "speaker": "sfb",
+        "name": "Chrome OS espa\u00f1ol de Estados Unidos",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "hi-in-x-multi",
+    "fileId": "hi-in-x-multi-r65",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/hi-in/hi-in-x-multi-r65.zvoice",
+    "sha256Checksum": "740cbcd83121a38c3df512aa6f66c901a423ba4a8b13f86f90458b1c7c2ee5d7",
+    "compressedSize": 17383320,
+    "speakers": [
+      {
+        "speaker": "cfn",
+        "name": "Chrome OS \u0939\u093f\u0928\u094d\u0926\u0940 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "hia",
+        "name": "Chrome OS \u0939\u093f\u0928\u094d\u0926\u0940 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "hic",
+        "name": "Chrome OS \u0939\u093f\u0928\u094d\u0926\u0940  3",
+        "gender": "female"
+      },
+      {
+        "speaker": "hid",
+        "name": "Chrome OS \u0939\u093f\u0928\u094d\u0926\u0940  4",
+        "gender": "male"
+      },
+      {
+        "speaker": "hie",
+        "name": "Chrome OS \u0939\u093f\u0928\u094d\u0926\u0940  5",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "en-au-x-multi",
+    "fileId": "en-au-x-multi-r69",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/en-au/en-au-x-multi-r69.zvoice",
+    "sha256Checksum": "5a1d60f0ee0e11e9239b4774ad337b300d29d590617524da78ca452bb231f8c5",
+    "compressedSize": 11093285,
+    "speakers": [
+      {
+        "speaker": "afh",
+        "name": "Chrome OS Australian English 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "aua",
+        "name": "Chrome OS Australian English 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "aub",
+        "name": "Chrome OS Australian English 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "auc",
+        "name": "Chrome OS Australian English 4",
+        "gender": "female"
+      },
+      {
+        "speaker": "aud",
+        "name": "Chrome OS Australian English 5",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "fr-fr-x-multi",
+    "fileId": "fr-fr-x-multi-r65",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/fr-fr/fr-fr-x-multi-r65.zvoice",
+    "sha256Checksum": "b4e87ea74c9f8a1633aefaa6be45c726d6842f80db8900c9d8e700933b4f1776",
+    "compressedSize": 17882811,
+    "speakers": [
+      {
+        "speaker": "vlf",
+        "name": "Chrome OS fran\u00e7ais 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "fra",
+        "name": "Chrome OS fran\u00e7ais 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "frb",
+        "name": "Chrome OS fran\u00e7ais 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "frc",
+        "name": "Chrome OS fran\u00e7ais 4",
+        "gender": "female"
+      },
+      {
+        "speaker": "frd",
+        "name": "Chrome OS fran\u00e7ais 5",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "de-de-x-multi",
+    "fileId": "de-de-x-multi-r65",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/de-de/de-de-x-multi-r65.zvoice",
+    "sha256Checksum": "33c7221556824163c26ef7162a18962d396566bf5235603fc5c80decb7202e3e",
+    "compressedSize": 15165197,
+    "speakers": [
+      {
+        "speaker": "nfh",
+        "name": "Chrome OS Deutsch 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "deb",
+        "name": "Chrome OS Deutsch 2",
+        "gender": "male"
+      },
+      {
+        "speaker": "deg",
+        "name": "Chrome OS Deutsch 3",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "es-es-x-multi",
+    "fileId": "es-es-x-multi-r62",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/es-es/es-es-x-multi-r62.zvoice",
+    "sha256Checksum": "dec11d0724a5a55590c386d3790070757213d6dceda78ca6808bfac5ff2d7888",
+    "compressedSize": 9127717,
+    "speakers": [
+      {
+        "speaker": "eea",
+        "name": "Chrome OS espa\u00f1ol 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "eec",
+        "name": "Chrome OS espa\u00f1ol 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "eed",
+        "name": "Chrome OS espa\u00f1ol 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "eee",
+        "name": "Chrome OS espa\u00f1ol 4",
+        "gender": "female"
+      },
+      {
+        "speaker": "eef",
+        "name": "Chrome OS espa\u00f1ol 5",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "ko-kr-x-multi",
+    "fileId": "ko-kr-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/ko-kr/ko-kr-x-multi-r59.zvoice",
+    "sha256Checksum": "3cd55aa3532efb1227afdda1df8b76e9c098dc92b2dec4a30fb74fcc05b070cc",
+    "compressedSize": 9852589,
+    "speakers": [
+      {
+        "speaker": "ism",
+        "name": "Chrome OS \ud55c\uad6d\uc5b4 1",
+        "gender": "male"
+      },
+      {
+        "speaker": "kob",
+        "name": "Chrome OS \ud55c\uad6d\uc5b4 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "koc",
+        "name": "Chrome OS \ud55c\uad6d\uc5b4 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "kod",
+        "name": "Chrome OS \ud55c\uad6d\uc5b4 4",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "nl-nl-x-multi",
+    "fileId": "nl-nl-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/nl-nl/nl-nl-x-multi-r59.zvoice",
+    "sha256Checksum": "cc4af0e06d0bea76a0207daa1492e20635ec26079b67eb2dbd4bb9fea101c417",
+    "compressedSize": 8164081,
+    "speakers": [
+      {
+        "speaker": "tfb",
+        "name": "Chrome OS Nederlands 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "bmh",
+        "name": "Chrome OS Nederlands 2",
+        "gender": "male"
+      },
+      {
+        "speaker": "dma",
+        "name": "Chrome OS Nederlands 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "lfc",
+        "name": "Chrome OS Nederlands 4",
+        "gender": "female"
+      },
+      {
+        "speaker": "yfr",
+        "name": "Chrome OS Nederlands 5",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "pl-pl-x-multi",
+    "fileId": "pl-pl-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/pl-pl/pl-pl-x-multi-r59.zvoice",
+    "sha256Checksum": "e4ab555397ce3e9242e604cffa209b39ce556974303cd968b99bef34437d0eb2",
+    "compressedSize": 10815276,
+    "speakers": [
+      {
+        "speaker": "oda",
+        "name": "Chrome OS Polski 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "afb",
+        "name": "Chrome OS Polski 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "bmg",
+        "name": "Chrome OS Polski 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "jmk",
+        "name": "Chrome OS Polski 4",
+        "gender": "male"
+      },
+      {
+        "speaker": "zfg",
+        "name": "Chrome OS Polski 5",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "id-id-x-multi",
+    "fileId": "id-id-x-multi-r61",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/id-id/id-id-x-multi-r61.zvoice",
+    "sha256Checksum": "c406e66c8ebaf83d166d5e3b02a39ac8ab2139024684a6953781da31731b8f27",
+    "compressedSize": 4615275,
+    "speakers": [
+      {
+        "speaker": "dfz",
+        "name": "Chrome OS Bahasa Indonesia 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "idc",
+        "name": "Chrome OS Bahasa Indonesia 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "idd",
+        "name": "Chrome OS Bahasa Indonesia 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "ide",
+        "name": "Chrome OS Bahasa Indonesia 4",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "tr-tr-x-multi",
+    "fileId": "tr-tr-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/tr-tr/tr-tr-x-multi-r59.zvoice",
+    "sha256Checksum": "24d3781b8c39323063c88daa6ae749356c1ac1b2b08e6bad28a44409f2f1ad79",
+    "compressedSize": 6405231,
+    "speakers": [
+      {
+        "speaker": "mfm",
+        "name": "Chrome OS T\u00fcrk\u00e7e 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "ama",
+        "name": "Chrome OS T\u00fcrk\u00e7e 2",
+        "gender": "male"
+      },
+      {
+        "speaker": "cfs",
+        "name": "Chrome OS T\u00fcrk\u00e7e 3",
+        "gender": "female"
+      },
+      {
+        "speaker": "efu",
+        "name": "Chrome OS T\u00fcrk\u00e7e 4",
+        "gender": "female"
+      },
+      {
+        "speaker": "tmc",
+        "name": "Chrome OS T\u00fcrk\u00e7e 5",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "yue-hk-x-multi",
+    "fileId": "yue-hk-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/yue-hk/yue-hk-x-multi-r59.zvoice",
+    "sha256Checksum": "de57f31a7c3dfe9021993896bdce38ecd1e92eb3af2b4873b9aa694bf1893a8b",
+    "compressedSize": 27439771,
+    "speakers": [
+      {
+        "speaker": "jar",
+        "name": "Chrome OS \u7cb5\u8a9e 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "yuc",
+        "name": "Chrome OS \u7cb5\u8a9e 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "yud",
+        "name": "Chrome OS \u7cb5\u8a9e 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "yue",
+        "name": "Chrome OS \u7cb5\u8a9e 4",
+        "gender": "female"
+      },
+      {
+        "speaker": "yuf",
+        "name": "Chrome OS \u7cb5\u8a9e 5",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "nb-no-x-multi",
+    "fileId": "nb-no-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/nb-no/nb-no-x-multi-r59.zvoice",
+    "sha256Checksum": "6e42016bdcec2a9d6bd1f05a40ce5631eefdd61c48351a3ef164b7ed64b730e1",
+    "compressedSize": 5257600,
+    "speakers": [
+      {
+        "speaker": "rfj",
+        "name": "Chrome OS Norsk Bokm\u00e5l 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "cfl",
+        "name": "Chrome OS Norsk Bokm\u00e5l 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "cmj",
+        "name": "Chrome OS Norsk Bokm\u00e5l 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "tfs",
+        "name": "Chrome OS Norsk Bokm\u00e5l 4",
+        "gender": "female"
+      },
+      {
+        "speaker": "tmg",
+        "name": "Chrome OS Norsk Bokm\u00e5l 5",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "fi-fi-x-multi",
+    "fileId": "fi-fi-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/fi-fi/fi-fi-x-multi-r59.zvoice",
+    "sha256Checksum": "b684fff55892f90ff71d46d56fdc215a1819fdc33542e7ddccd7a5d7b104a15d",
+    "compressedSize": 8590921,
+    "speakers": [
+      {
+        "speaker": "afi",
+        "name": "Chrome OS Suomi",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "vi-vn-x-multi",
+    "fileId": "vi-vn-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/vi-vn/vi-vn-x-multi-r59.zvoice",
+    "sha256Checksum": "94da73e8bd819f6dd2190d9b8926a3c1dd45c14deeb8e9a230219918a982225c",
+    "compressedSize": 7574840,
+    "speakers": [
+      {
+        "speaker": "gft",
+        "name": "Chrome OS Ti\u1ebfng Vi\u1ec7t 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "vic",
+        "name": "Chrome OS Ti\u1ebfng Vi\u1ec7t 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "vid",
+        "name": "Chrome OS Ti\u1ebfng Vi\u1ec7t 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "vie",
+        "name": "Chrome OS Ti\u1ebfng Vi\u1ec7t 4",
+        "gender": "female"
+      },
+      {
+        "speaker": "vif",
+        "name": "Chrome OS Ti\u1ebfng Vi\u1ec7t 5",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "pt-pt-x-multi",
+    "fileId": "pt-pt-x-multi-r57",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/pt-pt/pt-pt-x-multi-r57.zvoice",
+    "sha256Checksum": "deb30488f8cceab6f3b29fca55be6b4983363ee7dbfb82bebcce782a017a95fb",
+    "compressedSize": 14440919,
+    "speakers": [
+      {
+        "speaker": "ifm",
+        "name": "Chrome OS portugu\u00eas de Portugal",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "it-it-x-multi",
+    "fileId": "it-it-x-multi-r60",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/it-it/it-it-x-multi-r60.zvoice",
+    "sha256Checksum": "f7f5bd6f6f027d4fc47a08499ca22cb03752392ca9cae877d3e669b23045b0c0",
+    "compressedSize": 9352845,
+    "speakers": [
+      {
+        "speaker": "kda",
+        "name": "Chrome OS italiano 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "itb",
+        "name": "Chrome OS italiano 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "itc",
+        "name": "Chrome OS italiano 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "itd",
+        "name": "Chrome OS italiano 4",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "th-th-x-multi",
+    "fileId": "th-th-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/th-th/th-th-x-multi-r59.zvoice",
+    "sha256Checksum": "d9df54b20c15bc8d3292e9f779d0dc01a91d3da9babe2afb4886a5bc0d1c4f13",
+    "compressedSize": 8679486,
+    "speakers": [
+      {
+        "speaker": "thc",
+        "name": "Chrome OS \u0e44\u0e17\u0e22 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "thd",
+        "name": "Chrome OS \u0e44\u0e17\u0e22 2",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "da-dk-x-multi",
+    "fileId": "da-dk-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/da-dk/da-dk-x-multi-r59.zvoice",
+    "sha256Checksum": "05eb2676204bf52973ea58402d6eccdfa9f6db18838d725c05a30798ca6feede",
+    "compressedSize": 7538234,
+    "speakers": [
+      {
+        "speaker": "kfm",
+        "name": "Chrome OS Dansk 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "nmm",
+        "name": "Chrome OS Dansk 2",
+        "gender": "male"
+      },
+      {
+        "speaker": "sfp",
+        "name": "Chrome OS Dansk 3",
+        "gender": "female"
+      },
+      {
+        "speaker": "vfb",
+        "name": "Chrome OS Dansk 4",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "hu-hu-x-multi",
+    "fileId": "hu-hu-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/hu-hu/hu-hu-x-multi-r59.zvoice",
+    "sha256Checksum": "94b1eaa12388bb7db27c28f58d02efcd3a8decce8e434e69c8305e843f7c27fc",
+    "compressedSize": 6549753,
+    "speakers": [
+      {
+        "speaker": "kfl",
+        "name": "Chrome OS Magyar",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "bn-bd-x-multi",
+    "fileId": "bn-bd-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/bn-bd/bn-bd-x-multi-r59.zvoice",
+    "sha256Checksum": "e52486017b00f751a3821ff6164ed32818f33f1aedb7f34ba2913dc2562627fb",
+    "compressedSize": 9379096,
+    "speakers": [
+      {
+        "speaker": "ban",
+        "name": "Chrome OS \u09ac\u09be\u0982\u09b2\u09be",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "sv-se-x-multi",
+    "fileId": "sv-se-x-multi-r60",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/sv-se/sv-se-x-multi-r60.zvoice",
+    "sha256Checksum": "665b50f0b02a842f76238bc54a71ab18af3c58c470d0b97fbb1c0290949e025a",
+    "compressedSize": 6453685,
+    "speakers": [
+      {
+        "speaker": "lfs",
+        "name": "Chrome OS Svenska",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "cs-cz-x-multi",
+    "fileId": "cs-cz-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/cs-cz/cs-cz-x-multi-r59.zvoice",
+    "sha256Checksum": "600db9389607efd193c1783c8c02d5477912a08c9ff9ab307706c299096740ed",
+    "compressedSize": 8502943,
+    "speakers": [
+      {
+        "speaker": "jfs",
+        "name": "Chrome OS \u010de\u0161tina",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "km-kh-x-multi",
+    "fileId": "km-kh-x-multi-r58",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/km-kh/km-kh-x-multi-r58.zvoice",
+    "sha256Checksum": "3d94088437aee5e99e6f9ac74677a3a4325e536ed41838df3b0b1077efd83660",
+    "compressedSize": 4860853,
+    "speakers": [
+      {
+        "speaker": "khm",
+        "name": "Chrome OS \u1781\u17d2\u1798\u17c2\u179a",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "si-lk-x-multi",
+    "fileId": "si-lk-x-multi-r60",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/si-lk/si-lk-x-multi-r60.zvoice",
+    "sha256Checksum": "aae19140dcb0df0f8624fffe6b0b1f6d87847b42137f14ac4b602552ab54a546",
+    "compressedSize": 3889865,
+    "speakers": [
+      {
+        "speaker": "sin",
+        "name": "Chrome OS \u0dc3\u0dd2\u0d82\u0dc4\u0dbd",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "uk-ua-x-multi",
+    "fileId": "uk-ua-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/uk-ua/uk-ua-x-multi-r59.zvoice",
+    "sha256Checksum": "98d7bacad82158842a98ed18197fa9bfd125de130105b4c53549c4a8c15d4b5c",
+    "compressedSize": 15019499,
+    "speakers": [
+      {
+        "speaker": "hfd",
+        "name": "Chrome OS \u0443\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "ne-np-x-multi",
+    "fileId": "ne-np-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/ne-np/ne-np-x-multi-r59.zvoice",
+    "sha256Checksum": "60abf1456d16ea8306ec11310a10343847bdf4d0736f950ab4118ff301d03e03",
+    "compressedSize": 4977187,
+    "speakers": [
+      {
+        "speaker": "nep",
+        "name": "Chrome OS \u0928\u0947\u092a\u093e\u0932\u0940",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "el-gr-x-multi",
+    "fileId": "el-gr-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/el-gr/el-gr-x-multi-r59.zvoice",
+    "sha256Checksum": "73ddb656b66a4be2ca7a22982bee1c15ab792e3d407556e1d2313c5a6933d7b9",
+    "compressedSize": 11302775,
+    "speakers": [
+      {
+        "speaker": "vfz",
+        "name": "Chrome OS \u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "fil-ph-x-multi",
+    "fileId": "fil-ph-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/fil-ph/fil-ph-x-multi-r59.zvoice",
+    "sha256Checksum": "c29d1129f0286f4cb30314ddc9d638267b9c975d94de8bd8ca0752f7c238372d",
+    "compressedSize": 8251194,
+    "speakers": [
+      {
+        "speaker": "cfc",
+        "name": "Chrome OS Filipino 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "fic",
+        "name": "Chrome OS Filipino 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "fid",
+        "name": "Chrome OS Filipino 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "fie",
+        "name": "Chrome OS Filipino 4",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "sk-sk-x-multi",
+    "fileId": "sk-sk-x-multi-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/sk-sk/sk-sk-x-multi-r59.zvoice",
+    "sha256Checksum": "27c64b3e5c14288abf2a7bc02337d67aecab2672a3598a11d3d3d75c563a4825",
+    "compressedSize": 6628220,
+    "speakers": [
+      {
+        "speaker": "sfk",
+        "name": "Chrome OS Sloven\u010dina",
+        "gender": "female"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "ja-jp-x-multi",
+    "fileId": "ja-jp-x-multi-r61",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/ja-jp/ja-jp-x-multi-r61.zvoice",
+    "sha256Checksum": "5fe3143026115cb4e75ec0ddaaa2c81bf7e4153b3f9247652211c3dd4c1918d2",
+    "compressedSize": 28519486,
+    "speakers": [
+      {
+        "speaker": "jab",
+        "name": "Chrome OS \u65e5\u672c\u8a9e 1",
+        "gender": "female"
+      },
+      {
+        "speaker": "htm",
+        "name": "Chrome OS \u65e5\u672c\u8a9e 2",
+        "gender": "female"
+      },
+      {
+        "speaker": "jac",
+        "name": "Chrome OS \u65e5\u672c\u8a9e 3",
+        "gender": "male"
+      },
+      {
+        "speaker": "jad",
+        "name": "Chrome OS \u65e5\u672c\u8a9e 4",
+        "gender": "male"
+      }
+    ],
+    "remote": true
+  },
+  {
+    "id": "en-gb-x-multi-seanet",
+    "fileId": "en-gb-x-multi-seanet-r71",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/en-gb/en-gb-x-multi-seanet-r71.zvoice",
+    "sha256Checksum": "a9b44bbc1017cb8bbf2b37ddca8230289af420caf7c8e3fe050890077e2947ca",
+    "compressedSize": 13173004,
+    "speakers": [
+      {
+        "speaker": "rjs",
+        "name": "Google UK English 1 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "gba",
+        "name": "Google UK English 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "gbb",
+        "name": "Google UK English 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "gbc",
+        "name": "Google UK English 4 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "gbd",
+        "name": "Google UK English 5 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "gbg",
+        "name": "Google UK English 6 (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "en-gb-x-multi"
+  },
+  {
+    "id": "en-us-x-multi-seanet",
+    "fileId": "en-us-x-multi-seanet-r86",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/en-us/en-us-x-multi-seanet-r86.zvoice",
+    "sha256Checksum": "6902640ab9c05f21ec8ec3de6d90b8a5821d95c35c173a4c691d6d70152336f9",
+    "compressedSize": 12371122,
+    "speakers": [
+      {
+        "speaker": "iob",
+        "name": "Google US English 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "iog",
+        "name": "Google US English 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "iol",
+        "name": "Google US English 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "iom",
+        "name": "Google US English 4 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "tpc",
+        "name": "Google US English 5 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "tpd",
+        "name": "Google US English 6 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "tpf",
+        "name": "Google US English 7 (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "en-us-x-multi"
+  },
+  {
+    "id": "de-de-x-multi-seanet",
+    "fileId": "de-de-x-multi-seanet-r65",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/de-de/de-de-x-multi-seanet-r65.zvoice",
+    "sha256Checksum": "0579f13c3c95701a39e6997adec547edfb54a46e210e8692c7846e90b4848732",
+    "compressedSize": 8820268,
+    "speakers": [
+      {
+        "speaker": "nfh",
+        "name": "Google Deutsch 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "dea",
+        "name": "Google Deutsch 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "deb",
+        "name": "Google Deutsch 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "deg",
+        "name": "Google Deutsch 4 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "de-de-x-multi"
+  },
+  {
+    "id": "fr-fr-x-multi-seanet",
+    "fileId": "fr-fr-x-multi-seanet-r65",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/fr-fr/fr-fr-x-multi-seanet-r65.zvoice",
+    "sha256Checksum": "4311bc9959f7b03d8b977bf244d5d09c026241f8b21c3582536ca0754812723f",
+    "compressedSize": 11360799,
+    "speakers": [
+      {
+        "speaker": "vlf",
+        "name": "Google fran\u00e7ais 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "fra",
+        "name": "Google fran\u00e7ais 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "frb",
+        "name": "Google fran\u00e7ais 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "frc",
+        "name": "Google fran\u00e7ais 4 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "frd",
+        "name": "Google fran\u00e7ais 5 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "fr-fr-x-multi"
+  },
+  {
+    "id": "hi-in-x-multi-seanet",
+    "fileId": "hi-in-x-multi-seanet-r65",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/hi-in/hi-in-x-multi-seanet-r65.zvoice",
+    "sha256Checksum": "930f4ea8fcb7d411abf103b86b5b8344977156dac769b482294eae06eb09d2f5",
+    "compressedSize": 14422407,
+    "speakers": [
+      {
+        "speaker": "hia",
+        "name": "Google \u0939\u093f\u0928\u094d\u0926\u0940 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "hic",
+        "name": "Google \u0939\u093f\u0928\u094d\u0926\u0940 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "hid",
+        "name": "Google \u0939\u093f\u0928\u094d\u0926\u0940 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "hie",
+        "name": "Google \u0939\u093f\u0928\u094d\u0926\u0940 4 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "hi-in-x-multi"
+  },
+  {
+    "id": "pt-br-x-multi-seanet",
+    "fileId": "pt-br-x-multi-seanet-r67",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/pt-br/pt-br-x-multi-seanet-r67.zvoice",
+    "sha256Checksum": "73f848ee494752d4805c2f5c649107bf8b8fe5b569eadd773f6183fcdfc48b48",
+    "compressedSize": 10364090,
+    "speakers": [
+      {
+        "speaker": "afs",
+        "name": "Google portugu\u00eas do Brasil 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "ptd",
+        "name": "Google portugu\u00eas do Brasil 2 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "pte",
+        "name": "Google portugu\u00eas do Brasil 3 (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "pt-br-x-multi"
+  },
+  {
+    "id": "th-th-x-multi-seanet",
+    "fileId": "th-th-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/th-th/th-th-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "8ae5c9bb86583eeccedcae14031296adbde01d860e734900d92e6a814d42dce1",
+    "compressedSize": 10334191,
+    "speakers": [
+      {
+        "speaker": "thc",
+        "name": "Google \u0e44\u0e17\u0e22 (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "th-th-x-multi"
+  },
+  {
+    "id": "es-es-x-multi-seanet",
+    "fileId": "es-es-x-multi-seanet-r62",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/es-es/es-es-x-multi-seanet-r62.zvoice",
+    "sha256Checksum": "ed44b6b7cac5b52962a89c8e081b8b83e4193f7dc87de5a84c3794c2f3d7063d",
+    "compressedSize": 9699478,
+    "speakers": [
+      {
+        "speaker": "eea",
+        "name": "Google espa\u00f1ol 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "eec",
+        "name": "Google espa\u00f1ol 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "eed",
+        "name": "Google espa\u00f1ol 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "eee",
+        "name": "Google espa\u00f1ol 4 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "eef",
+        "name": "Google espa\u00f1ol 5 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "es-es-x-multi"
+  },
+  {
+    "id": "sv-se-x-multi-seanet",
+    "fileId": "sv-se-x-multi-seanet-r60",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/sv-se/sv-se-x-multi-seanet-r60.zvoice",
+    "sha256Checksum": "311960281f2ace6a54f7093ceaa02c00901aea96e5db1e18f1111cc392fd12c6",
+    "compressedSize": 8613011,
+    "speakers": [
+      {
+        "speaker": "lfs",
+        "name": "Google Svenska 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "afp",
+        "name": "Google Svenska 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "cfg",
+        "name": "Google Svenska 3 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "cmh",
+        "name": "Google Svenska 4 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "dmc",
+        "name": "Google Svenska 5 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "sv-se-x-multi"
+  },
+  {
+    "id": "es-us-x-multi-seanet",
+    "fileId": "es-us-x-multi-seanet-r69",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/es-us/es-us-x-multi-seanet-r69.zvoice",
+    "sha256Checksum": "499170572013eb20cb56d5f38e3cefb7c0c1fa9cf4dc31f9f01dc4248c0cb9de",
+    "compressedSize": 10107352,
+    "speakers": [
+      {
+        "speaker": "sfb",
+        "name": "Google espa\u00f1ol de Estados Unidos 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "esc",
+        "name": "Google espa\u00f1ol de Estados Unidos 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "esd",
+        "name": "Google espa\u00f1ol de Estados Unidos 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "esf",
+        "name": "Google espa\u00f1ol de Estados Unidos 4 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "es-us-x-multi"
+  },
+  {
+    "id": "it-it-x-multi-seanet",
+    "fileId": "it-it-x-multi-seanet-r60",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/it-it/it-it-x-multi-seanet-r60.zvoice",
+    "sha256Checksum": "4d4c150e43bcac77d699638abeebf43a4b45a7362d3e43167b345d89621686a5",
+    "compressedSize": 7833717,
+    "speakers": [
+      {
+        "speaker": "kda",
+        "name": "Google italiano 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "itb",
+        "name": "Google italiano 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "itc",
+        "name": "Google italiano 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "itd",
+        "name": "Google italiano 4 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "it-it-x-multi"
+  },
+  {
+    "id": "en-au-x-multi-seanet",
+    "fileId": "en-au-x-multi-seanet-r69",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/en-au/en-au-x-multi-seanet-r69.zvoice",
+    "sha256Checksum": "30f9d908ab5f4c85c494179762bb903a27c4261b9b7cd0a7915e6b04f137d16f",
+    "compressedSize": 12254020,
+    "speakers": [
+      {
+        "speaker": "aua",
+        "name": "Google Australian English 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "aub",
+        "name": "Google Australian English 2 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "auc",
+        "name": "Google Australian English 3 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "aud",
+        "name": "Google Australian English 4 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "en-au-x-multi"
+  },
+  {
+    "id": "pt-pt-x-multi-seanet",
+    "fileId": "pt-pt-x-multi-seanet-r57",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/pt-pt/pt-pt-x-multi-seanet-r57.zvoice",
+    "sha256Checksum": "578afba9b875f0328ca542b8f97c8730b7beb043f8af65b1b237a5c3d8fa02f0",
+    "compressedSize": 16207119,
+    "speakers": [
+      {
+        "speaker": "jfb",
+        "name": "Google portugu\u00eas de Portugal 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "jmn",
+        "name": "Google portugu\u00eas de Portugal 2 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "pmj",
+        "name": "Google portugu\u00eas de Portugal 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "sfs",
+        "name": "Google portugu\u00eas de Portugal 4 (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "pt-pt-x-multi"
+  },
+  {
+    "id": "ko-kr-x-multi-seanet",
+    "fileId": "ko-kr-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/ko-kr/ko-kr-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "1777bf734c0f59d9e17c9c75837a01af66f8706b40076a77da4b2cfd2d402ffe",
+    "compressedSize": 9217046,
+    "speakers": [
+      {
+        "speaker": "ism",
+        "name": "Google \ud55c\uad6d\uc5b4 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "kob",
+        "name": "Google \ud55c\uad6d\uc5b4 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "koc",
+        "name": "Google \ud55c\uad6d\uc5b4 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "kod",
+        "name": "Google \ud55c\uad6d\uc5b4 4 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "ko-kr-x-multi"
+  },
+  {
+    "id": "id-id-x-multi-seanet",
+    "fileId": "id-id-x-multi-seanet-r61",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/id-id/id-id-x-multi-seanet-r61.zvoice",
+    "sha256Checksum": "39d72eee3ce9a9ff67fe963ddd0815ab4eab7deeee9a78d56e11838480f1216f",
+    "compressedSize": 6940506,
+    "speakers": [
+      {
+        "speaker": "dfz",
+        "name": "Google Bahasa Indonesia 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "idc",
+        "name": "Google Bahasa Indonesia 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "idd",
+        "name": "Google Bahasa Indonesia 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "ide",
+        "name": "Google Bahasa Indonesia 4 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "id-id-x-multi"
+  },
+  {
+    "id": "tr-tr-x-multi-seanet",
+    "fileId": "tr-tr-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/tr-tr/tr-tr-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "1441aac355a26dd36982abc7cf1ac416e87de55a6315672335415831534bf730",
+    "compressedSize": 7920294,
+    "speakers": [
+      {
+        "speaker": "mfm",
+        "name": "Google T\u00fcrk\u00e7e 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "ama",
+        "name": "Google T\u00fcrk\u00e7e 2 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "cfs",
+        "name": "Google T\u00fcrk\u00e7e 3 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "efu",
+        "name": "Google T\u00fcrk\u00e7e 4 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "tmc",
+        "name": "Google T\u00fcrk\u00e7e 5 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "tr-tr-x-multi"
+  },
+  {
+    "id": "da-dk-x-multi-seanet",
+    "fileId": "da-dk-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/da-dk/da-dk-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "4ada071d6e9afb2df9be57e6d3b611f6132c00f5b1eb2e091ca4513a25aa9c73",
+    "compressedSize": 8541640,
+    "speakers": [
+      {
+        "speaker": "kfm",
+        "name": "Google Dansk 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "nmm",
+        "name": "Google Dansk 2 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "sfp",
+        "name": "Google Dansk 3 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "vfb",
+        "name": "Google Dansk 4 (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "da-dk-x-multi"
+  },
+  {
+    "id": "nb-no-x-multi-seanet",
+    "fileId": "nb-no-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/nb-no/nb-no-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "43396d965957159e42f45cbf3dbf4dd57193808614090b23729bd60a041d0fa2",
+    "compressedSize": 7123171,
+    "speakers": [
+      {
+        "speaker": "rfj",
+        "name": "Google Norsk Bokm\u00e5l 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "cfl",
+        "name": "Google Norsk Bokm\u00e5l 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "cmj",
+        "name": "Google Norsk Bokm\u00e5l 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "tfs",
+        "name": "Google Norsk Bokm\u00e5l 4 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "tmg",
+        "name": "Google Norsk Bokm\u00e5l 5 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "nb-no-x-multi"
+  },
+  {
+    "id": "hu-hu-x-multi-seanet",
+    "fileId": "hu-hu-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/hu-hu/hu-hu-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "34c98d83e13bf23c36485381e30d3d06fbd5f6a83f78a23d85306c1b1601f72b",
+    "compressedSize": 8372826,
+    "speakers": [
+      {
+        "speaker": "kfl",
+        "name": "Google Magyar (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "hu-hu-x-multi"
+  },
+  {
+    "id": "fi-fi-x-multi-seanet",
+    "fileId": "fi-fi-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/fi-fi/fi-fi-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "bca1e22e2bdd164b8a4accd3f74fb6405e7657932b2bba1573a09ff6de3bd4ed",
+    "compressedSize": 11957683,
+    "speakers": [
+      {
+        "speaker": "afi",
+        "name": "Google Suomi (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "fi-fi-x-multi"
+  },
+  {
+    "id": "bn-bd-x-multi-seanet",
+    "fileId": "bn-bd-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/bn-bd/bn-bd-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "8defeac4fde82eb98f890ffc96f1a142902af0fac26e392362055b9a54eda7ea",
+    "compressedSize": 8035183,
+    "speakers": [
+      {
+        "speaker": "ban",
+        "name": "Google \u09ac\u09be\u0982\u09b2\u09be (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "bn-bd-x-multi"
+  },
+  {
+    "id": "cs-cz-x-multi-seanet",
+    "fileId": "cs-cz-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/cs-cz/cs-cz-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "2df653ca73240f1c7d5ff1949ad6b34973826380ef025e8f7233feeda244b8bc",
+    "compressedSize": 9618777,
+    "speakers": [
+      {
+        "speaker": "jfs",
+        "name": "Google \u010de\u0161tina (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "cs-cz-x-multi"
+  },
+  {
+    "id": "si-lk-x-multi-seanet",
+    "fileId": "si-lk-x-multi-seanet-r60",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/si-lk/si-lk-x-multi-seanet-r60.zvoice",
+    "sha256Checksum": "4083092192a3f68ed50a31a88e0d12c1f721c0882498d0fa69d2f57038d236c4",
+    "compressedSize": 6711825,
+    "speakers": [
+      {
+        "speaker": "sin",
+        "name": "Google \u0dc3\u0dd2\u0d82\u0dc4\u0dbd (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "si-lk-x-multi"
+  },
+  {
+    "id": "ne-np-x-multi-seanet",
+    "fileId": "ne-np-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/ne-np/ne-np-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "0e5e910191993cf5efd1f23835b79d51251437a37e94d13ed2da4d702496f524",
+    "compressedSize": 7989233,
+    "speakers": [
+      {
+        "speaker": "nep",
+        "name": "Google \u0928\u0947\u092a\u093e\u0932\u0940 (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "ne-np-x-multi"
+  },
+  {
+    "id": "el-gr-x-multi-seanet",
+    "fileId": "el-gr-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/el-gr/el-gr-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "c0323cfae2dbfdb4449ccab607c2e2b5568f8d442a26cb0c540c5d8061f54ef9",
+    "compressedSize": 7837697,
+    "speakers": [
+      {
+        "speaker": "vfz",
+        "name": "Google \u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "el-gr-x-multi"
+  },
+  {
+    "id": "fil-ph-x-multi-seanet",
+    "fileId": "fil-ph-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/fil-ph/fil-ph-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "befbd0347335f7eecc998866f5b783c4ebcc58afe7618404d2483a07f778232f",
+    "compressedSize": 9424509,
+    "speakers": [
+      {
+        "speaker": "cfc",
+        "name": "Google Filipino 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "fic",
+        "name": "Google Filipino 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "fid",
+        "name": "Google Filipino 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "fie",
+        "name": "Google Filipino 4 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "fil-ph-x-multi"
+  },
+  {
+    "id": "sk-sk-x-multi-seanet",
+    "fileId": "sk-sk-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/sk-sk/sk-sk-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "2553de510e41fcfc17cf1bd98fd09ba67c8da298e600cd2d2b4264de668b592c",
+    "compressedSize": 7770067,
+    "speakers": [
+      {
+        "speaker": "sfk",
+        "name": "Google Sloven\u010dina (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "sk-sk-x-multi"
+  },
+  {
+    "id": "pl-pl-x-multi-seanet",
+    "fileId": "pl-pl-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/pl-pl/pl-pl-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "d894083ebcf2f5077c29a7d52fe4f8a1546cfd752f99ed26df18c0fe6576b85e",
+    "compressedSize": 9952523,
+    "speakers": [
+      {
+        "speaker": "oda",
+        "name": "Google Polski 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "afb",
+        "name": "Google Polski 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "bmg",
+        "name": "Google Polski 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "jmk",
+        "name": "Google Polski 4 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "zfg",
+        "name": "Google Polski 5 (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "pl-pl-x-multi"
+  },
+  {
+    "id": "uk-ua-x-multi-seanet",
+    "fileId": "uk-ua-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/uk-ua/uk-ua-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "17b2278ec6bc2ec979cdefc5b570f42bec4ee0fbc4d9ca22623b86cb35b52441",
+    "compressedSize": 14721377,
+    "speakers": [
+      {
+        "speaker": "hfd",
+        "name": "Google \u0443\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "uk-ua-x-multi"
+  },
+  {
+    "id": "nl-nl-x-multi-seanet",
+    "fileId": "nl-nl-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/nl-nl/nl-nl-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "4a27f80d1d1201aacc74a090a45f6d10eceda5efc4e86a40cb9101c1fca3b375",
+    "compressedSize": 7820565,
+    "speakers": [
+      {
+        "speaker": "tfb",
+        "name": "Google Nederlands 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "bmh",
+        "name": "Google Nederlands 2 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "dma",
+        "name": "Google Nederlands 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "lfc",
+        "name": "Google Nederlands 4 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "yfr",
+        "name": "Google Nederlands 5 (Natural)",
+        "gender": "female"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "nl-nl-x-multi"
+  },
+  {
+    "id": "ja-jp-x-multi-seanet",
+    "fileId": "ja-jp-x-multi-seanet-r61",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/ja-jp/ja-jp-x-multi-seanet-r61.zvoice",
+    "sha256Checksum": "1182b28465ebcbb848aeab30e2b8c8fcb61c70b351cc8e11175fca61548f7bab",
+    "compressedSize": 31003516,
+    "speakers": [
+      {
+        "speaker": "jab",
+        "name": "Google \u65e5\u672c\u8a9e 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "jac",
+        "name": "Google \u65e5\u672c\u8a9e 2 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "jad",
+        "name": "Google \u65e5\u672c\u8a9e 3 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "ja-jp-x-multi"
+  },
+  {
+    "id": "vi-vn-x-multi-seanet",
+    "fileId": "vi-vn-x-multi-seanet-r59",
+    "url": "https://redirector.gvt1.com/edgedl/android/tts/v26/vi-vn/vi-vn-x-multi-seanet-r59.zvoice",
+    "sha256Checksum": "daa5f4380a7d7c44374d1403e7764e2499cde9b658363a1f0b159a89799c2e81",
+    "compressedSize": 10625782,
+    "speakers": [
+      {
+        "speaker": "gft",
+        "name": "Google Ti\u1ebfng Vi\u1ec7t 1 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "vic",
+        "name": "Google Ti\u1ebfng Vi\u1ec7t 2 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "vid",
+        "name": "Google Ti\u1ebfng Vi\u1ec7t 3 (Natural)",
+        "gender": "male"
+      },
+      {
+        "speaker": "vie",
+        "name": "Google Ti\u1ebfng Vi\u1ec7t 4 (Natural)",
+        "gender": "female"
+      },
+      {
+        "speaker": "vif",
+        "name": "Google Ti\u1ebfng Vi\u1ec7t 5 (Natural)",
+        "gender": "male"
+      }
+    ],
+    "remote": true,
+    "dependentVoiceId": "vi-vn-x-multi"
+  }
+]
