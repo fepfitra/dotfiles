@@ -62,6 +62,18 @@ export let workflow = #{
 		strategy: "merge",
 		unsafe_shell_hooks: helper::arch_prescripts("vivaldi vivaldi-ffmpeg-codecs")
 	},
+	skykeep: #{
+		targets: "~/.config/io.github.yashwanthkamireddi.Skykeep",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: helper::arch_prescripts("skykeep-bin")
+	},
+	megasync: #{
+		targets: "~/.local/share/data/Mega Limited",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: helper::arch_prescripts("megasync-bin")
+	},
 	obs: #{
 		targets: "~/.config/obs-studio",
 		enabled: true,
