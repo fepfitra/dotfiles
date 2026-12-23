@@ -1,6 +1,3 @@
-fn some_function(data) {
-    "echo test" + data;
-};
 fn arch_install(pkg) {
 	return "bin=$(command -v yay || command -v paru); $bin -Q "+ pkg + " 2>/dev/null || $bin -S " + pkg +  " --noconfirm";
 }

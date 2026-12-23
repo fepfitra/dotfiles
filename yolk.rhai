@@ -12,6 +12,7 @@ let eggs = #{
 	fonts: #{
 		targets: "~/.local/share/fonts",
 		enabled: true,
+		unsafe_shell_hooks: helper::arch_prescripts("noto-fonts noto-fonts-cjk noto-fonts-extra noto-fonts-emoji ttf-cascadia-code tex-gyre-fonts cantarell-fonts ttf-liberation ttf-carlito gsfonts")
 	},
 	fun: #{
 		targets: "~/.config/fun",

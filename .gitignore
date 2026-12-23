@@ -97,3 +97,6 @@ eggs/**/History/
 
 # FVM Version Cache
 .fvm/
+# Thunderbird profile (local only, contains secrets)
+eggs/thunderbird/*
+!eggs/thunderbird/.gitkeep
