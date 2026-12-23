@@ -55,6 +55,12 @@ export let workflow = #{
 		enabled: true,
 		strategy: "merge",
 	},
+	dcal: #{
+		targets: "~/.local/share/dankcal",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: helper::arch_prescripts("dux-calendar-bin")
+	},
 	conduit: #{
 		targets: "~/.config/Conduit",
 		enabled: true,
