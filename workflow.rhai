@@ -55,6 +55,15 @@ export let workflow = #{
 		enabled: true,
 		strategy: "merge",
 	},
+	keyring: #{
+		targets: "~/.local/share/keyring",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: "bash $HOME/.config/yolk/eggs/keyring/install.sh",
+			pre_undeploy: "sudo -n pacman -R --noconfirm gnome-keyring",
+		}
+	},
 	zapfast: #{
 		targets: "~/.local/share/zapfast",
 		enabled: true,
