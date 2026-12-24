@@ -64,6 +64,12 @@ export let workflow = #{
 			pre_undeploy: "sudo -n pacman -R --noconfirm gnome-keyring",
 		}
 	},
+	"jupyterlab-desktop": #{
+		targets: "~/.local/share/jupyterlab-desktop",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: helper::arch_prescripts("jupyterlab-desktop-bin")
+	},
 	zapfast: #{
 		targets: "~/.local/share/zapfast",
 		enabled: true,
