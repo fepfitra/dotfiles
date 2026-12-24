@@ -55,6 +55,15 @@ export let workflow = #{
 		enabled: true,
 		strategy: "merge",
 	},
+	zapfast: #{
+		targets: "~/.local/share/zapfast",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: "pacman -Q zapfast 2>/dev/null || curl -fsSL https://zapfast.rocks/install | sh",
+			pre_undeploy: "sudo -n pacman -R --noconfirm zapfast",
+		}
+	},
 	darkline: #{
 		targets: "~/.local/share/darkline",
 		enabled: true,
