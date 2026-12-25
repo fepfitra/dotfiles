@@ -64,6 +64,15 @@ export let workflow = #{
 			pre_undeploy: "sudo -n pacman -R --noconfirm gnome-keyring",
 		}
 	},
+	sysstat: #{
+		targets: "~/.local/share/sysstat",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: helper::arch_install("sysstat") + " && sudo -n systemctl enable --now sysstat-collect.timer sysstat.service systemd-oomd.service",
+			pre_undeploy: helper::arch_uninstall("sysstat"),
+		}
+	},
 	"jupyterlab-desktop": #{
 		targets: "~/.local/share/jupyterlab-desktop",
 		enabled: true,
