@@ -28,6 +28,11 @@ export let workflow = #{
 		enabled: true,
 		unsafe_shell_hooks: helper::arch_prescripts("onefetch")
 	},
+	xdg: #{
+		targets: "~/.config",
+		enabled: true,
+		strategy: "merge",
+	},
 	starship: #{
 		targets: "~/.config",
 		enabled: true,
