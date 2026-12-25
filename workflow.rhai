@@ -103,7 +103,7 @@ export let workflow = #{
 		strategy: "merge",
 		unsafe_shell_hooks: #{
 			pre_deploy: helper::arch_install("waydroid") + " && \"$HOME/.config/yolk/eggs/waydroid/install.sh\"",
-			pre_undeploy: helper::arch_uninstall("waydroid") + " ; sudo -n rm -rf /var/lib/waydroid",
+			pre_undeploy: "systemctl --user disable --now waydroid-session.service 2>/dev/null ; rm -f $HOME/.config/systemd/user/waydroid-session.service ; systemctl --user daemon-reload ; sudo -n systemctl disable --now waydroid-container.service 2>/dev/null ; sudo -n lxc-stop -P /var/lib/waydroid/lxc -n waydroid 2>/dev/null ; paru -R --noconfirm waydroid ; for m in $(findmnt -R /var/lib/waydroid -n -o TARGET 2>/dev/null | tac); do sudo -n umount -l $m; done ; sudo -n rm -rf /var/lib/waydroid ; true",
 		}
 	},
 	"android-cli": #{
