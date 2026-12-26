@@ -28,6 +28,15 @@ export let workflow = #{
 		enabled: true,
 		unsafe_shell_hooks: helper::arch_prescripts("onefetch")
 	},
+	bluetooth: #{
+		targets: "~/.local/share/bluetooth",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: helper::arch_install("bluez bluez-utils") + " && sudo -n systemctl enable --now bluetooth.service",
+			pre_undeploy: helper::arch_uninstall("bluez bluez-utils"),
+		}
+	},
 	xdg: #{
 		targets: "~/.config",
 		enabled: true,
