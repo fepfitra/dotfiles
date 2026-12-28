@@ -28,6 +28,15 @@ export let workflow = #{
 		enabled: true,
 		unsafe_shell_hooks: helper::arch_prescripts("onefetch")
 	},
+	"artcraft-launcher": #{
+		targets: "~/.local/share/artcraft-launcher",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: "bash $HOME/.config/yolk/eggs/artcraft-launcher/install.sh",
+			pre_undeploy: "sudo -n pacman -R --noconfirm ai.storyteller.artcraft-launcher",
+		}
+	},
 	tinydroid: #{
 		targets: "~/.local/share/tinydroid-egg",
 		enabled: true,
