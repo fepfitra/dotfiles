@@ -29,7 +29,7 @@ export let workflow = #{
 		unsafe_shell_hooks: helper::arch_prescripts("onefetch")
 	},
 	"artcraft-launcher": #{
-		targets: "~/.local/share/artcraft-launcher",
+		targets: "~/.local/share/artcraft-launcher-egg",
 		enabled: true,
 		strategy: "merge",
 		unsafe_shell_hooks: #{
