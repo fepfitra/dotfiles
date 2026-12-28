@@ -28,6 +28,15 @@ export let workflow = #{
 		enabled: true,
 		unsafe_shell_hooks: helper::arch_prescripts("onefetch")
 	},
+	tinydroid: #{
+		targets: "~/.local/share/tinydroid-egg",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: "bash $HOME/.config/yolk/eggs/tinydroid/install.sh",
+			pre_undeploy: "rm -rf ~/.local/share/tinydroid ~/.local/bin/tinydroid ~/.local/share/applications/tinydroid.desktop",
+		}
+	},
 	bluetooth: #{
 		targets: "~/.local/share/bluetooth",
 		enabled: true,

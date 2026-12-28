@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Tinydroid
+GenericName=Android App Runtime
+Comment=Run Android apps without a phone (Wine-like, no VM)
+Exec=sh -c 'tinydroid --serve 8080 --net & sleep 1; xdg-open http://localhost:8080'
+Icon=tinydroid
+Terminal=false
+Categories=Development;Emulator;
+StartupNotify=true

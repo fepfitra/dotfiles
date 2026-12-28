@@ -1,0 +1,4 @@
+#!/bin/sh
+# Tinydroid launcher: the runtime expects to run from its own folder (image/, storage/).
+cd "$HOME/.local/share/tinydroid" || exit 1
+exec ./tinydroid "$@"
