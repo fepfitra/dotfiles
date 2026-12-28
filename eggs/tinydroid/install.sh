@@ -17,6 +17,7 @@ if [ ! -x "$DEST/tinydroid" ]; then
 fi
 
 install -Dm755 "$SRC/tinydroid" "$HOME/.local/bin/tinydroid"
+install -Dm755 "$SRC/tinydroid-window" "$HOME/.local/bin/tinydroid-window"
 install -Dm644 "$SRC/tinydroid.desktop" "$HOME/.local/share/applications/tinydroid.desktop"
 update-desktop-database "$HOME/.local/share/applications" 2>/dev/null || true
 echo "tinydroid ready: tinydroid --serve 8080 --net  → http://localhost:8080"
