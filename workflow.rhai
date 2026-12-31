@@ -162,6 +162,15 @@ export let workflow = #{
 			pre_undeploy: "rm -rf ~/.local/bin/darkline ~/.local/bin/darkline-desktop ~/.local/share/anomaly.darkline ~/.local/share/applications/anomaly.darkline.desktop",
 		}
 	},
+	mobolink: #{
+		targets: "~/.local/share/mobolink",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: "$HOME/.config/yolk/eggs/mobolink/install.sh",
+			pre_undeploy: "sudo -n pacman -R --noconfirm mobolink-bin",
+		}
+	},
 	waydroid: #{
 		targets: "~/.local/share/waydroid",
 		enabled: true,
