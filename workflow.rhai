@@ -28,6 +28,12 @@ export let workflow = #{
 		enabled: true,
 		unsafe_shell_hooks: helper::arch_prescripts("onefetch")
 	},
+	limusic: #{
+		targets: "~/.local/share/limusic",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: helper::arch_prescripts("limusic-bin")
+	},
 	xtool: #{
 		targets: "~/.local/share/xtool",
 		enabled: true,
