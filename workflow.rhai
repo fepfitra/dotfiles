@@ -28,6 +28,15 @@ export let workflow = #{
 		enabled: true,
 		unsafe_shell_hooks: helper::arch_prescripts("onefetch")
 	},
+	xtool: #{
+		targets: "~/.local/share/xtool",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: "bash $HOME/.config/yolk/eggs/xtool/install.sh",
+			pre_undeploy: "sudo -n rm -f /usr/local/bin/xtool",
+		}
+	},
 	altserver: #{
 		targets: "~/.local/share/altserver",
 		enabled: true,
