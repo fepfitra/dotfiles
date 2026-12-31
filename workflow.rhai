@@ -28,6 +28,15 @@ export let workflow = #{
 		enabled: true,
 		unsafe_shell_hooks: helper::arch_prescripts("onefetch")
 	},
+	altserver: #{
+		targets: "~/.local/share/altserver",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: "paru -S --needed --noconfirm altserver-bin usbmuxd && sudo -n systemctl enable --now usbmuxd.service altserver.service",
+			pre_undeploy: "sudo -n systemctl disable --now altserver.service ; paru -R --noconfirm altserver-bin",
+		}
+	},
 	"artcraft-launcher": #{
 		targets: "~/.local/share/artcraft-launcher-egg",
 		enabled: true,
