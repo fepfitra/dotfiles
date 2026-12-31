@@ -28,6 +28,15 @@ export let workflow = #{
 		enabled: true,
 		unsafe_shell_hooks: helper::arch_prescripts("onefetch")
 	},
+	patch: #{
+		targets: "~/.local/share/patch-egg",
+		enabled: true,
+		strategy: "merge",
+		unsafe_shell_hooks: #{
+			pre_deploy: "curl -fsSL https://patch.smr.gg/install.sh | sh",
+			pre_undeploy: "curl -fsSL https://patch.smr.gg/install.sh | sh -s -- --uninstall ; rm -rf ~/.config/patch ~/.cache/patch",
+		}
+	},
 	limusic: #{
 		targets: "~/.local/share/limusic",
 		enabled: true,
