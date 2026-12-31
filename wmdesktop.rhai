@@ -6,7 +6,7 @@ export let wmdesktop = #{
 		enabled: true,
 		templates: ["config.kdl"],
 		unsafe_shell_hooks: #{
-			pre_deploy: helper::arch_install("niri"),
+			pre_deploy: helper::arch_install("niri vulkan-intel"),
 		}
 	},
 	rofi: #{
