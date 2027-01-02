@@ -1,0 +1,9 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "dankscale": {
+      "repo": "https://github.com/dwright134/dms-dankscale",
+      "commit": "d3f09cd4088809a9f28b016742befea2c1e1a8cc"
+    }
+  }
+}

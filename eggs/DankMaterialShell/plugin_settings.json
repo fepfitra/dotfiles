@@ -20,5 +20,9 @@
     "enabled": true,
     "noTrigger": false,
     "trigger": "\\"
+  },
+  "dankscale": {
+    "enabled": true,
+    "lastAccount": "a2d7"
   }
 }

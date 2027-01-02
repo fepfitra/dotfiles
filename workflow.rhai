@@ -162,6 +162,13 @@ export let workflow = #{
 			pre_undeploy: "rm -rf ~/.local/bin/darkline ~/.local/bin/darkline-desktop ~/.local/share/anomaly.darkline ~/.local/share/applications/anomaly.darkline.desktop",
 		}
 	},
+	sunshine: #{
+		targets: "~/.config/sunshine",
+		enabled: true,
+		unsafe_shell_hooks: #{
+			pre_deploy: helper::arch_install("sunshine-bin intel-media-driver"),
+		}
+	},
 	mobolink: #{
 		targets: "~/.local/share/mobolink",
 		enabled: true,

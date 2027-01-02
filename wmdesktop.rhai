@@ -9,6 +9,13 @@ export let wmdesktop = #{
 			pre_deploy: helper::arch_install("niri vulkan-intel"),
 		}
 	},
+	biri: #{
+		targets: "~/.config/biri",
+		enabled: true,
+		unsafe_shell_hooks: #{
+			pre_deploy: helper::arch_install("biri-altinstall-git vulkan-intel"),
+		}
+	},
 	rofi: #{
 		targets: #{
 				"rofi_conf": "~/.config/rofi",

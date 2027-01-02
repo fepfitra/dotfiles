@@ -1,0 +1,11 @@
+// Biri session config: reuse the niri config (incl. DMS includes) + virtual iPad output.
+include "/home/fep/.config/niri/config.kdl"
+
+// Virtual second monitor streamed to the iPad via Sunshine/Moonlight.
+output "ipad" {
+    create-virtual
+    isolated
+    mode "2160x1620@60.000"
+    scale 2
+    position x=1920 y=0
+}
